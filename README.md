@@ -1,27 +1,19 @@
-# Awesome-Cloud-Networking-Connectivity
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Networking & Connectivity - Zero-Trust Mesh VPN, SASE, SD-WAN, Multi-Cloud NaaS & eBPF Routing" width="100%" />
+</p>
 
-## Top Cloud Networking & Connectivity Tools Ecosystem
+# 🌐 Awesome Cloud Networking & Connectivity
 
-
+## 🚀 Top Cloud Networking, Zero-Trust Mesh VPN, SASE, SD-WAN & Multi-Cloud Connectivity Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=gold" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=orange" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=green" alt="License"/></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
 </p>
 
 
@@ -147,3 +139,39 @@ Below is a detailed comparison of commercial Cloud Networking, Zero-Trust Connec
 | **[Cato Networks](https://catonetworks.com)** | **$3B+ Valuation** ($773M+ raised, private unicorn) | 🟩 Single-vendor SASE Cloud Platform converging global private SLA-backed backbone, SD-WAN edges, ZTNA, FWaaS, and cloud vSockets. | Cato Global Private Backbone, vSocket (AWS, Azure, GCP), IPsec, BGP, SDP Zero-Trust client | **From ~$100/site/month** (10 Mbps–25 Mbps site bandwidth tier) + **~$15/user/month** ZTNA | **Free Trial Only**: **14-day to 30-day** guided SASE cloud test-drive and proof-of-value trial |
 
 | **[Tailscale](https://tailscale.com)** | **$1.5B+ Valuation** ($115M+ raised, Series B/C unicorn) | ⚪ Zero-config mesh VPN built on **WireGuard** enabling instant peer-to-peer connectivity across cloud VPCs, Kubernetes pods, and developer devices. | WireGuard, DERP relays, Subnet Routers, Exit Nodes, MagicDNS, Tailscale SSH, OIDC/SAML SSO | **$6/user/month** (Starter plan; **$18/user/month** Premium) | **Permanent Free Tier**: Personal plan free forever for **3 users and 100 devices** |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Curated open-source **WireGuard mesh VPNs**, **eBPF/CNI cloud networking**, **reverse tunnels**, **cloud routers/SDN**, and **edge firewall/SD-WAN** projects, **sorted by GitHub stars (descending)**:
+
+| Repository | Stars | Category | Core Capabilities |
+|:---|:---|:---|:---|
+| 🚀 **[fatedier/frp](https://github.com/fatedier/frp)** | <a href="https://github.com/fatedier/frp/stargazers"><img src="https://img.shields.io/github/stars/fatedier/frp?style=social&color=white" alt="GitHub stars"/></a> | 🚇 Reverse Tunnel / NAT Traversal | Fast reverse proxy to expose local servers behind NAT or firewalls to the public internet over TCP, UDP, HTTP, and HTTPS. |
+| 🔐 **[juanfont/headscale](https://github.com/juanfont/headscale)** | <a href="https://github.com/juanfont/headscale/stargazers"><img src="https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white" alt="GitHub stars"/></a> | 🕸️ WireGuard Mesh Control Plane | Open-source, self-hosted implementation of the Tailscale control server for full sovereignty over your WireGuard mesh. |
+| ⚡ **[cilium/cilium](https://github.com/cilium/cilium)** | <a href="https://github.com/cilium/cilium/stargazers"><img src="https://img.shields.io/github/stars/cilium/cilium?style=social&color=white" alt="GitHub stars"/></a> | 🐝 eBPF Cloud-Native Networking | eBPF-based networking, observability, and security for Kubernetes and multi-cloud clusters (replaces kube-proxy & iptables). |
+| 📡 **[openwrt/openwrt](https://github.com/openwrt/openwrt)** | <a href="https://github.com/openwrt/openwrt/stargazers"><img src="https://img.shields.io/github/stars/openwrt/openwrt?style=social&color=white" alt="GitHub stars"/></a> | 📶 Embedded Router & Edge OS | Linux-based extensible operating system for embedded routers, edge gateways, WireGuard appliances, and SD-WAN CPEs. |
+| 🐦 **[netbirdio/netbird](https://github.com/netbirdio/netbird)** | <a href="https://github.com/netbirdio/netbird/stargazers"><img src="https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white" alt="GitHub stars"/></a> | 🔐 Zero-Trust WireGuard Mesh | Combines WireGuard-based overlay networking with Zero-Trust access controls, SSO/MFA, and automated NAT traversal. |
+| 🌌 **[slackhq/nebula](https://github.com/slackhq/nebula)** | <a href="https://github.com/slackhq/nebula/stargazers"><img src="https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white" alt="GitHub stars"/></a> | 🌐 Scalable P2P Overlay Network | Mutual-TLS authenticated, certificate-based peer-to-peer overlay network built for tens of thousands of cloud and edge hosts. |
+| 🌍 **[zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** | <a href="https://github.com/zerotier/ZeroTierOne/stargazers"><img src="https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white" alt="GitHub stars"/></a> | 🔗 Virtual Ethernet & P2P SDN | Global virtual Ethernet switch combining SDN, P2P encrypted tunnels, and multipath WAN bonding across clouds and devices. |
+| 🐳 **[wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)** | <a href="https://github.com/wg-easy/wg-easy/stargazers"><img src="https://img.shields.io/github/stars/wg-easy/wg-easy?style=social&color=white" alt="GitHub stars"/></a> | 🛠️ Self-Hosted WireGuard UI | All-in-one Dockerized WireGuard VPN server with a clean web admin UI for rapid peer provisioning and QR code configs. |
+| 🦀 **[rapiz1/rathole](https://github.com/rapiz1/rathole)** | <a href="https://github.com/rapiz1/rathole/stargazers"><img src="https://img.shields.io/github/stars/rapiz1/rathole?style=social&color=white" alt="GitHub stars"/></a> | 🚇 High-Performance Reverse Proxy | Lightweight, high-throughput Rust reverse tunnel for exposing services behind NAT with minimal memory footprint. |
+| 🔥 **[firezone/firezone](https://github.com/firezone/firezone)** | <a href="https://github.com/firezone/firezone/stargazers"><img src="https://img.shields.io/github/stars/firezone/firezone?style=social&color=white" alt="GitHub stars"/></a> | 🛡️ Zero-Trust Access & WireGuard | Open-source Zero-Trust Network Access (ZTNA) platform built on WireGuard with granular policy enforcement and SSO. |
+| 🧩 **[gravitl/netmaker](https://github.com/gravitl/netmaker/stargazers"><img src="https://img.shields.io/github/stars/gravitl/netmaker?style=social&color=white" alt="GitHub stars"/></a> | <a href="https://github.com/gravitl/netmaker/stargazers"><img src="https://img.shields.io/github/stars/gravitl/netmaker?style=social&color=white" alt="GitHub stars"/></a> | 🕸️ Kernel WireGuard Mesh | Automates fast kernel-space WireGuard mesh networks across multi-cloud VPCs, Kubernetes clusters, and edge sites. |
+| 🛡️ **[opnsense/core](https://github.com/opnsense/core)** | <a href="https://github.com/opnsense/core/stargazers"><img src="https://img.shields.io/github/stars/opnsense/core?style=social&color=white" alt="GitHub stars"/></a> | 🧱 Open-Source Firewall & SD-WAN | FreeBSD-based enterprise firewall, routing, WireGuard/IPsec VPN, and traffic-shaping platform with web GUI. |
+| 🚦 **[FRRouting/frr](https://github.com/FRRouting/frr)** | <a href="https://github.com/FRRouting/frr/stargazers"><img src="https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white" alt="GitHub stars"/></a> | 🧭 Cloud BGP / OSPF / EVPN Suite | Full-featured IP routing protocol suite (BGP, OSPF, IS-IS, EVPN, VXLAN) powering cloud data centers and virtual routers. |
+| 🦀 **[cloudflare/boringtun](https://github.com/cloudflare/boringtun)** | <a href="https://github.com/cloudflare/boringtun/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/boringtun?style=social&color=white" alt="GitHub stars"/></a> | ⚡ Userspace WireGuard in Rust | High-performance, memory-safe userspace implementation of the WireGuard protocol written in Rust by Cloudflare. |
+| 🛣️ **[vyos/vyos-1x](https://github.com/vyos/vyos-1x)** | <a href="https://github.com/vyos/vyos-1x/stargazers"><img src="https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white" alt="GitHub stars"/></a> | ☁️ Virtual Cloud Router OS | Open-source Debian-based network OS for cloud BGP routing, WireGuard/IPsec VPNs, and software-defined WANs. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request to add new Cloud Networking, SASE, SD-WAN, or Zero-Trust Mesh platforms or open-source repositories.
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and star counts are tracked for informational comparison and may change over time. Always verify current enterprise quotes and licensing terms directly with each vendor.
