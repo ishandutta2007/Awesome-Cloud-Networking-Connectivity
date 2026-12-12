@@ -14,6 +14,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=orange" alt="Issues"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-Networking-Connectivity/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Networking-Connectivity?style=flat-square&color=green" alt="License"/></a>
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -165,6 +166,23 @@ Curated open-source **WireGuard mesh VPNs**, **eBPF/CNI cloud networking**, **re
 | 🚦 **[FRRouting/frr](https://github.com/FRRouting/frr)** | <a href="https://github.com/FRRouting/frr/stargazers"><img src="https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white" alt="GitHub stars"/></a> | 🧭 Cloud BGP / OSPF / EVPN Suite | Full-featured IP routing protocol suite (BGP, OSPF, IS-IS, EVPN, VXLAN) powering cloud data centers and virtual routers. |
 | 🦀 **[cloudflare/boringtun](https://github.com/cloudflare/boringtun)** | <a href="https://github.com/cloudflare/boringtun/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/boringtun?style=social&color=white" alt="GitHub stars"/></a> | ⚡ Userspace WireGuard in Rust | High-performance, memory-safe userspace implementation of the WireGuard protocol written in Rust by Cloudflare. |
 | 🛣️ **[vyos/vyos-1x](https://github.com/vyos/vyos-1x)** | <a href="https://github.com/vyos/vyos-1x/stargazers"><img src="https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white" alt="GitHub stars"/></a> | ☁️ Virtual Cloud Router OS | Open-source Debian-based network OS for cloud BGP routing, WireGuard/IPsec VPNs, and software-defined WANs. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Networking-Connectivity&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Networking-Connectivity&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Networking & Connectivity**! 🙌
+
+If you find this directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and **sharing** it with your network and DevOps/NetOps teams
+- ☕ **Buying me a coffee / Sponsoring** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
